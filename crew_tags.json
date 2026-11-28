@@ -340,5 +340,19 @@
     "icon_id": "132514053",
     "icon_id2": "132514053",
     "brackets": true
+  },
+  "1082822112": {
+    "text": "HITTAS",
+    "colors": [
+      "#2355ff"
+    ],
+    "direction": "left",
+    "anim": "float",
+    "speed": 4,
+    "anim_height": 5,
+    "anim_speed": 10,
+    "font": "SpecialElite",
+    "outline": "#060e2b",
+    "icon_id": "121728716974915"
   }
 }
