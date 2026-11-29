@@ -206,7 +206,8 @@
       "#f50303"
     ],
     "direction": "right",
-    "font": "ArialBold"
+    "font": "ArialBold",
+    "brackets": true
   },
   "67791703": {
     "text": "VICE",
