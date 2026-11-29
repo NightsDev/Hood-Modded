@@ -367,6 +367,15 @@
     "outline": "#ffb3d9",
     "animated": false
   },
+  "917971059": {
+    "text": "psak",
+    "colors": [
+      "#f7aad2"
+    ],
+    "anim": "float",
+    "font": "Garamond",
+    "outline": "#f9e8f9"
+  },
   "981953580": {
     "text": "freedom",
     "colors": [
