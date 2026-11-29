@@ -342,6 +342,18 @@
     "icon_id2": "96126135666471",
     "brackets": true
   },
+  "763890339": {
+    "text": "uwu:3",
+    "colors": [
+      "#ffffff"
+    ],
+    "direction": "up",
+    "anim": "float",
+    "side": "right",
+    "font": "GothamBold",
+    "outline": "#ffb3d9",
+    "animated": false
+  },
   "981953580": {
     "text": "freedom",
     "colors": [
