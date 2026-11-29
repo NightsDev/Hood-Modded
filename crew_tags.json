@@ -367,6 +367,19 @@
     "outline": "#ffb3d9",
     "animated": false
   },
+  "899752714": {
+    "text": "Save Your Tears",
+    "colors": [
+      "#000000",
+      "#c0c0c0",
+      "#000000"
+    ],
+    "direction": "right",
+    "anim": "float",
+    "font": "Fantasy",
+    "outline": "#000000",
+    "icon_id": "122585680400129"
+  },
   "917971059": {
     "text": "psak",
     "colors": [
