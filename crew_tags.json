@@ -29,6 +29,23 @@
     "font": "SpecialElite",
     "icon_id2": "81611546007212"
   },
+  "7268109": {
+    "text": "husk",
+    "colors": [
+      "#000000",
+      "#171717",
+      "#303030",
+      "#575757",
+      "#707070",
+      "#8c8c8c",
+      "#adadad",
+      "#c7c7c7",
+      "#dbdbdb",
+      "#ffffff"
+    ],
+    "font": "IndieFlower",
+    "icon_id": "108798969927627"
+  },
   "8482045": {
     "text": "Aisir",
     "colors": [
