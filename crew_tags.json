@@ -15,6 +15,20 @@
     "outline": "#000001",
     "icon_id2": "108426048068568"
   },
+  "4282565": {
+    "text": "REDEMPTION",
+    "colors": [
+      "#ae1d1d",
+      "#ae1d1d",
+      "#ffffff",
+      "#ffffff"
+    ],
+    "direction": "right",
+    "anim": "float",
+    "side": "right",
+    "font": "SpecialElite",
+    "icon_id2": "81611546007212"
+  },
   "8482045": {
     "text": "Aisir",
     "colors": [
