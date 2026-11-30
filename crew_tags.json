@@ -222,6 +222,16 @@
     "outline": "#10001f",
     "icon_id2": "118733389341133"
   },
+  "58741926": {
+    "text": "nine²",
+    "colors": [
+      "#030202",
+      "#550000"
+    ],
+    "direction": "down",
+    "side": "right",
+    "font": "Code"
+  },
   "59827848": {
     "text": "#14",
     "colors": [
