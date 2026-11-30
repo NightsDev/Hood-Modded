@@ -66,6 +66,19 @@
     "outline": "#262628",
     "icon_id": "94044428564994"
   },
+  "11680446": {
+    "text": "ymi",
+    "colors": [
+      "#73f3ff",
+      "#bffbff"
+    ],
+    "direction": "right",
+    "anim": "jelly",
+    "font": "FredokaOne",
+    "outline": "#00f0ff",
+    "icon_id": "125678197795721",
+    "brackets": true
+  },
   "13303439": {
     "text": "Hxstile",
     "colors": [
