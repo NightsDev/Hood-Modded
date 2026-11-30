@@ -140,6 +140,17 @@
     "outline": "#000000",
     "icon_id": "81601629199071"
   },
+  "16280326": {
+    "text": "UJI",
+    "colors": [
+      "#081f3f",
+      "#5a9fff"
+    ],
+    "anim": "orbit",
+    "font": "Antique",
+    "outline": "#000000",
+    "icon_id": "86482937383952"
+  },
   "16826065": {
     "text": "LXXSD",
     "colors": [
