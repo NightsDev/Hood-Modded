@@ -140,18 +140,6 @@
     "outline": "#000000",
     "icon_id": "81601629199071"
   },
-  "16187952": {
-    "text": "bazerks",
-    "colors": [
-      "#a580ca"
-    ],
-    "direction": "down",
-    "anim": "orbit",
-    "font": "Garamond",
-    "outline": "#000000",
-    "icon_id": "1576823429716246751",
-    "icon_id2": "1576823429716246751"
-  },
   "16280326": {
     "text": "UJI",
     "colors": [
