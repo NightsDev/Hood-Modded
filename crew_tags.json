@@ -338,6 +338,20 @@
     "font": "SourceSansBold",
     "brackets": true
   },
+  "514895822": {
+    "text": "mango",
+    "colors": [
+      "#ffc013",
+      "#ff9a08",
+      "#f05a16"
+    ],
+    "direction": "right",
+    "anim": "float",
+    "font": "Bodoni",
+    "outline": "#42150f",
+    "icon_id": "100262199684877",
+    "icon_id2": "80636304760843"
+  },
   "752577058": {
     "text": "PROSPER",
     "colors": [
