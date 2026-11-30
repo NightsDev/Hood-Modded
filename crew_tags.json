@@ -163,6 +163,15 @@
     "icon_id": "112774819989228",
     "icon_id2": "112774819989228"
   },
+  "34654040": {
+    "text": "Seal Team 6",
+    "colors": [
+      "#ffffff",
+      "#87ceeb"
+    ],
+    "side": "right",
+    "font": "GothamMedium"
+  },
   "34762923": {
     "text": "/KFG",
     "colors": [
