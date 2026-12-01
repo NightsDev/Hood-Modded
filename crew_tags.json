@@ -146,6 +146,18 @@
     "outline": "#000000",
     "icon_id": "81601629199071"
   },
+  "16187952": {
+    "text": "BZK",
+    "colors": [
+      "#a580ca"
+    ],
+    "direction": "down",
+    "anim": "orbit",
+    "font": "Garamond",
+    "outline": "#000000",
+    "icon_id": "71716727103095",
+    "icon_id2": "71716727103095"
+  },
   "16280326": {
     "text": "UJI",
     "colors": [
