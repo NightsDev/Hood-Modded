@@ -205,6 +205,18 @@
     "outline": "#000000",
     "icon_id": "51838212"
   },
+  "34783067": {
+    "text": "KAWAII",
+    "colors": [
+      "#ffd1f6",
+      "#ffffff"
+    ],
+    "anim": "float",
+    "side": "right",
+    "speed": 0.5,
+    "font": "FredokaOne",
+    "icon_id": "85854417210416"
+  },
   "34856382": {
     "text": "masked",
     "colors": [
