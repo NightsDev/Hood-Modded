@@ -93,19 +93,6 @@
     "outline": "#000000",
     "icon_id": "84018778513098"
   },
-  "14199014": {
-    "text": "FRAUD",
-    "colors": [
-      "#000001",
-      "#ffffff"
-    ],
-    "direction": "right",
-    "anim": "wave",
-    "speed": 0.5,
-    "anim_height": 1,
-    "anim_speed": 5,
-    "font": "Fantasy"
-  },
   "15231396": {
     "text": "KARMA",
     "colors": [
