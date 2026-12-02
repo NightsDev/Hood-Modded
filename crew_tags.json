@@ -354,6 +354,18 @@
     "outline": "#830000",
     "brackets": true
   },
+  "273845944": {
+    "text": "505",
+    "colors": [
+      "#8f8f8f"
+    ],
+    "direction": "right",
+    "anim": "float",
+    "side": "right",
+    "font": "SpecialElite",
+    "outline": "#242424",
+    "icon_id": "78596008803607"
+  },
   "292402942": {
     "text": "Goated",
     "colors": [
