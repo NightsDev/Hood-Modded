@@ -217,6 +217,15 @@
     "outline": "#000000",
     "animated": false
   },
+  "35427684": {
+    "text": "seraph :p",
+    "colors": [
+      "#00ffff",
+      "#ffffff"
+    ],
+    "side": "right",
+    "font": "SourceSansBold"
+  },
   "35662260": {
     "text": "TALK TO ME",
     "colors": [
