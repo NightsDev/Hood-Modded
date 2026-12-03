@@ -374,6 +374,22 @@
     "side": "right",
     "font": "PermanentMarker"
   },
+  "351533391": {
+    "text": "Coco Triad",
+    "colors": [
+      "#2e5a33",
+      "#3f7d45",
+      "#6fa85f",
+      "#9dd683",
+      "#c8f2b0",
+      "#a5db86",
+      "#3a8548",
+      "#f4455c"
+    ],
+    "direction": "down",
+    "outline": "#192613",
+    "icon_id2": "119097761722097"
+  },
   "479063652": {
     "text": "KRONOS",
     "colors": [
