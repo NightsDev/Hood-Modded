@@ -66,6 +66,27 @@
     "outline": "#262628",
     "icon_id": "94044428564994"
   },
+  "9916361": {
+    "text": "budget cuts",
+    "colors": [
+      "#000000",
+      "#ffffff",
+      "#ffffff",
+      "#000000",
+      "#ffffff",
+      "#ffffff",
+      "#000000",
+      "#ffffff",
+      "#ffffff",
+      "#000000"
+    ],
+    "anim": "swing",
+    "side": "right",
+    "anim_height": 10,
+    "font": "Antique",
+    "icon_id": "111716028502288",
+    "icon_id2": "119942180842898"
+  },
   "11680446": {
     "text": "ymi",
     "colors": [
