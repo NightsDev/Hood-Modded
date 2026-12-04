@@ -410,6 +410,30 @@
     "outline": "#192613",
     "icon_id2": "119097761722097"
   },
+  "424886194": {
+    "text": "cynicism",
+    "colors": [
+      "#ffbdde",
+      "#ffaed7",
+      "#ff9ccf",
+      "#ff8ac6",
+      "#ffbdde",
+      "#ffaed7",
+      "#ff9ccf"
+    ],
+    "anim": "float",
+    "side": "right",
+    "speed": 0.5,
+    "anim_height": 3,
+    "anim_speed": 3,
+    "x_offset": 0,
+    "y_offset": 0,
+    "font": "FredokaOne",
+    "outline": "#ffdef3",
+    "icon_id": "83841868347997",
+    "icon_id2": "173809924",
+    "animated": false
+  },
   "479063652": {
     "text": "KRONOS",
     "colors": [
