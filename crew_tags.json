@@ -341,19 +341,6 @@
     "outline": "#000000",
     "icon_id": "110905603581287"
   },
-  "202815618": {
-    "text": "200720",
-    "colors": [
-      "#660000",
-      "#000000"
-    ],
-    "direction": "right",
-    "anim": "orbit",
-    "side": "right",
-    "font": "Fondamento",
-    "outline": "#000000",
-    "icon_id": "89727743090448"
-  },
   "225583120": {
     "text": "FATES DECAY",
     "colors": [
