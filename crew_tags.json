@@ -489,20 +489,6 @@
     "icon_id2": "96126135666471",
     "brackets": true
   },
-  "757044321": {
-    "text": "Tokyo Ghoul",
-    "colors": [
-      "#4a0404",
-      "#000000",
-      "#000000",
-      "#4a0404"
-    ],
-    "direction": "left",
-    "anim": "orbit",
-    "font": "Fondamento",
-    "outline": "#000000",
-    "icon_id": "14052945258"
-  },
   "763890339": {
     "text": "uwu:3",
     "colors": [
