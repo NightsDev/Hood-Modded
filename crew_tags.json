@@ -176,6 +176,18 @@
     "outline": "#000000",
     "icon_id": "86482937383952"
   },
+  "16534124": {
+    "text": "sleepyK",
+    "colors": [
+      "#ffffff"
+    ],
+    "direction": "up",
+    "anim": "swing",
+    "side": "right",
+    "font": "Cartoon",
+    "icon_id": "14219539457",
+    "icon_id2": "14219539457"
+  },
   "16826065": {
     "text": "LXXSD",
     "colors": [
