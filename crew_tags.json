@@ -243,6 +243,41 @@
     "side": "right",
     "font": "SourceSansBold"
   },
+  "35527633": {
+    "text": "SleepyK",
+    "colors": [
+      "#ff1717",
+      "#100002",
+      "#e00018",
+      "#350006",
+      "#ff4141",
+      "#030001",
+      "#b30012",
+      "#ff001f",
+      "#200004",
+      "#f00000",
+      "#65000a",
+      "#ff3030",
+      "#4d0008",
+      "#cc0015",
+      "#0a0002",
+      "#99000f",
+      "#ff1025",
+      "#80000d",
+      "#d00000",
+      "#170003"
+    ],
+    "direction": "left",
+    "anim": "float",
+    "speed": 0.5,
+    "anim_height": 5,
+    "anim_speed": 5,
+    "x_offset": 50,
+    "y_offset": 50,
+    "font": "PermanentMarker",
+    "outline": "#000000",
+    "icon_id2": "128275831371795"
+  },
   "35662260": {
     "text": "TALK TO ME",
     "colors": [
