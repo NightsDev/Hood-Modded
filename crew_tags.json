@@ -234,6 +234,18 @@
     "outline": "#000000",
     "animated": false
   },
+  "34970330": {
+    "text": "Visuals",
+    "colors": [
+      "#8b0000",
+      "#000000"
+    ],
+    "direction": "right",
+    "side": "right",
+    "font": "GrenzeGotisch",
+    "outline": "#000000",
+    "icon_id": "94361088531277"
+  },
   "35427684": {
     "text": "seraph :p",
     "colors": [
