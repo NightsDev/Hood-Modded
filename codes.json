@@ -1,6 +1,6 @@
 
 {
-  "HAPPYTHANKSGIVINGDHM!": {
+  "HOODMAS26!": {
     "Reward": [
       {
         "Crate": "PremiumKnife",
@@ -12,12 +12,6 @@
       },
       "STOMP_EFFECT",
       100
-    ]
-  },
-  "MIDWEEKUPDATE!": {
-    "Reward": [
-      "STOMP_EFFECT",
-      50
     ]
   }
 }
