@@ -475,6 +475,20 @@
     "icon_id": "100262199684877",
     "icon_id2": "80636304760843"
   },
+  "747142367": {
+    "text": "/Glory",
+    "colors": [
+      "#202020",
+      "#505050"
+    ],
+    "direction": "right",
+    "anim": "wave",
+    "side": "right",
+    "anim_speed": 2.5,
+    "font": "AmaticSC",
+    "outline": "#000000",
+    "animated": false
+  },
   "752577058": {
     "text": "PROSPER",
     "colors": [
