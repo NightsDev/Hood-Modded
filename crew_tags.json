@@ -113,6 +113,18 @@
     "outline": "#000000",
     "icon_id": "84018778513098"
   },
+  "14470179": {
+    "text": "Etherium",
+    "colors": [
+      "#8f8aa6"
+    ],
+    "anim": "wave",
+    "side": "right",
+    "font": "Antique",
+    "outline": "#000000",
+    "icon_id": "130700330456870",
+    "brackets": true
+  },
   "15231396": {
     "text": "KARMA",
     "colors": [
