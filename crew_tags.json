@@ -575,6 +575,25 @@
     "font": "Garamond",
     "outline": "#f9e8f9"
   },
+  "939208451": {
+    "text": "The First Shinigami",
+    "colors": [
+      "#ffffff",
+      "#e6e6e6",
+      "#c0c0c0",
+      "#777777",
+      "#242424",
+      "#000000"
+    ],
+    "anim": "orbit",
+    "speed": 0.25,
+    "anim_height": 3,
+    "anim_speed": 3,
+    "font": "SourceSansBold",
+    "outline": "#777777",
+    "icon_id": "85346291703370",
+    "brackets": true
+  },
   "1082822112": {
     "text": "HITTAS",
     "colors": [
