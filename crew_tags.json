@@ -576,7 +576,7 @@
     "outline": "#f9e8f9"
   },
   "939208451": {
-    "text": "The First Shinigami",
+    "text": "The False God",
     "colors": [
       "#ffffff",
       "#e6e6e6",
@@ -585,7 +585,8 @@
       "#242424",
       "#000000"
     ],
-    "anim": "orbit",
+    "anim": "swing",
+    "side": "right",
     "speed": 0.25,
     "anim_height": 3,
     "anim_speed": 3,
