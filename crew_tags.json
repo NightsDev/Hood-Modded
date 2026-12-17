@@ -15,6 +15,22 @@
     "outline": "#000001",
     "icon_id2": "108426048068568"
   },
+  "4282565": {
+    "text": "redemption",
+    "colors": [
+      "#1e2f4d",
+      "#8c0707",
+      "#ffffff",
+      "#4a8fe7",
+      "#218c28",
+      "#0b4f11",
+      "#e61717"
+    ],
+    "anim": "wave",
+    "side": "right",
+    "font": "Kalam",
+    "icon_id2": "107135378357852"
+  },
   "7268109": {
     "text": "husk",
     "colors": [
