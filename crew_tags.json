@@ -219,6 +219,35 @@
     "side": "right",
     "font": "SourceSansBold"
   },
+  "35527633": {
+    "text": "LYFESTYLE",
+    "colors": [
+      "#00ffff",
+      "#e0ffff",
+      "#7df9ff",
+      "#ffffff",
+      "#00e5f5",
+      "#b2ffff",
+      "#00ced1",
+      "#f0ffff",
+      "#40e0d0",
+      "#d6ffff",
+      "#00bfcb",
+      "#ffffff",
+      "#5ce1e6",
+      "#a5f3f4",
+      "#00ddeb",
+      "#e8ffff",
+      "#20c5d5",
+      "#c4ffff",
+      "#009ead",
+      "#f5ffff"
+    ],
+    "anim": "orbit",
+    "font": "Antique",
+    "outline": "#b8e5f8",
+    "icon_id2": "137831469"
+  },
   "35662260": {
     "text": "TALK TO ME",
     "colors": [
