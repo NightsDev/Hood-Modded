@@ -429,18 +429,6 @@
     "icon_id2": "173809924",
     "animated": false
   },
-  "479063652": {
-    "text": "KRONOS",
-    "colors": [
-      "#ffffff",
-      "#004ae3",
-      "#000000"
-    ],
-    "direction": "right",
-    "anim": "shake",
-    "font": "SourceSansBold",
-    "brackets": true
-  },
   "514895822": {
     "text": "mango",
     "colors": [
