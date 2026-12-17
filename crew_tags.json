@@ -469,32 +469,6 @@
     "outline": "#000000",
     "animated": false
   },
-  "752577058": {
-    "text": "PROSPER",
-    "colors": [
-      "#7b00ff",
-      "#c0c0c0",
-      "#c0c0c0",
-      "#aa00ff",
-      "#c0c0c0",
-      "#c0c0c0",
-      "#aa00ff",
-      "#c0c0c0",
-      "#c0c0c0",
-      "#aa00ff",
-      "#c0c0c0",
-      "#c0c0c0",
-      "#7b00ff"
-    ],
-    "direction": "left",
-    "anim": "wave",
-    "speed": 2,
-    "font": "Bodoni",
-    "outline": "#460091",
-    "icon_id": "96126135666471",
-    "icon_id2": "96126135666471",
-    "brackets": true
-  },
   "757044321": {
     "text": "Tokyo Ghoul✘✘✘✘",
     "colors": [
