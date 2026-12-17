@@ -433,6 +433,25 @@
     "outline": "#ffb3d9",
     "animated": false
   },
+  "878733760": {
+    "text": "/Vertk",
+    "colors": [
+      "#000000",
+      "#ffffff",
+      "#e6e6e6",
+      "#ffb5d9",
+      "#d94d99",
+      "#222222",
+      "#ffffff"
+    ],
+    "direction": "down",
+    "anim": "wave",
+    "side": "right",
+    "speed": 1,
+    "font": "IndieFlower",
+    "outline": "#1a0000",
+    "icon_id2": "90191240928067"
+  },
   "899752714": {
     "text": "Save Your Tears",
     "colors": [
