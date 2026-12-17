@@ -152,19 +152,6 @@
     "outline": "#1d091f",
     "icon_id2": "77907040062731"
   },
-  "15743897": {
-    "text": "/rebornW",
-    "colors": [
-      "#000000",
-      "#ffffff",
-      "#000000"
-    ],
-    "direction": "left",
-    "speed": 0.3,
-    "font": "SpecialElite",
-    "outline": "#000000",
-    "icon_id": "81601629199071"
-  },
   "16187952": {
     "text": "BZK",
     "colors": [
