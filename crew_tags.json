@@ -395,6 +395,21 @@
     "icon_id": "100262199684877",
     "icon_id2": "80636304760843"
   },
+  "747142367": {
+    "text": "Glory",
+    "colors": [
+      "#0f0f11"
+    ],
+    "direction": "right",
+    "anim": "wave",
+    "side": "right",
+    "speed": 0.05,
+    "anim_speed": 2,
+    "font": "Arcade",
+    "outline": "#030303",
+    "icon_id": "110402190481236",
+    "animated": false
+  },
   "757044321": {
     "text": "Tokyo Ghoul✘✘✘✘",
     "colors": [
