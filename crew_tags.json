@@ -253,16 +253,6 @@
     "anim": "glitch",
     "font": "Code"
   },
-  "61519939": {
-    "text": "yakuza",
-    "colors": [
-      "#010002",
-      "#f50303"
-    ],
-    "direction": "right",
-    "font": "ArialBold",
-    "brackets": true
-  },
   "67791703": {
     "text": "VICE",
     "colors": [
