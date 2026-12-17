@@ -433,6 +433,40 @@
     "outline": "#ffb3d9",
     "animated": false
   },
+  "815060432": {
+    "text": "2 ALIVË",
+    "colors": [
+      "#e60000",
+      "#ffffff",
+      "#cc0000",
+      "#f5f5f5",
+      "#ff2424",
+      "#b80000",
+      "#ffffff",
+      "#d90000",
+      "#eeeeee",
+      "#ff0000",
+      "#c90000",
+      "#ffffff",
+      "#e32636",
+      "#f8f8f8",
+      "#d00000",
+      "#ffffff",
+      "#a80000",
+      "#ff3333",
+      "#f5f5f5",
+      "#e60000"
+    ],
+    "anim": "float",
+    "speed": 0.6,
+    "anim_height": 8,
+    "anim_speed": 4,
+    "x_offset": 10,
+    "y_offset": 10,
+    "font": "Fondamento",
+    "outline": "#ffffff",
+    "icon_id": "4787980919"
+  },
   "878733760": {
     "text": "/Vertk",
     "colors": [
