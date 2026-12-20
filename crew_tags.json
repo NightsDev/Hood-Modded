@@ -394,6 +394,17 @@
     "icon_id": "100262199684877",
     "icon_id2": "80636304760843"
   },
+  "544629808": {
+    "text": "Emperor",
+    "colors": [
+      "#000000"
+    ],
+    "anim": "glitch",
+    "font": "Antique",
+    "outline": "#ececeb",
+    "icon_id": "115536767296748",
+    "animated": false
+  },
   "631255707": {
     "text": "ㅤ",
     "colors": [
