@@ -121,6 +121,19 @@
     "outline": "#000000",
     "icon_id2": "132292778701997"
   },
+  "15485676": {
+    "text": "Y.N.V",
+    "colors": [
+      "#000000"
+    ],
+    "direction": "left",
+    "anim": "wave",
+    "font": "Arial",
+    "outline": "#000000",
+    "icon_id": "130430472972436",
+    "icon_id2": "130430472972436",
+    "animated": false
+  },
   "15574754": {
     "text": "demolishedK",
     "colors": [
