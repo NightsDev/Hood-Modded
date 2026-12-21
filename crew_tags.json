@@ -351,21 +351,6 @@
     "outline": "#192613",
     "icon_id2": "119097761722097"
   },
-  "399717002": {
-    "text": "SILENT",
-    "colors": [
-      "#700000",
-      "#000000"
-    ],
-    "direction": "right",
-    "anim": "orbit",
-    "anim_height": 4,
-    "anim_speed": 5,
-    "font": "Antique",
-    "outline": "#000000",
-    "icon_id": "129590970330311",
-    "brackets": true
-  },
   "424886194": {
     "text": "cynicism",
     "colors": [
