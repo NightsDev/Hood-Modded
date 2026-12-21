@@ -83,6 +83,32 @@
     "icon_id": "125678197795721",
     "brackets": true
   },
+  "13303439": {
+    "text": "/Hxstile",
+    "colors": [
+      "#ffffff",
+      "#000000",
+      "#ffffff",
+      "#000000",
+      "#ffffff",
+      "#000000",
+      "#ffffff",
+      "#000000",
+      "#ffffff",
+      "#000000",
+      "#ffffff",
+      "#000000"
+    ],
+    "direction": "right",
+    "anim": "orbit",
+    "speed": 4,
+    "anim_height": 6,
+    "anim_speed": 5,
+    "font": "PatrickHand",
+    "outline": "#000000",
+    "icon_id": "84018778513098",
+    "icon_id2": "84018778513098"
+  },
   "14470179": {
     "text": "Ethereum",
     "colors": [
