@@ -83,20 +83,6 @@
     "icon_id": "125678197795721",
     "brackets": true
   },
-  "13303439": {
-    "text": "Hxstile",
-    "colors": [
-      "#000000",
-      "#5c0000",
-      "#000000",
-      "#450e34",
-      "#000000"
-    ],
-    "anim": "float",
-    "font": "PatrickHand",
-    "outline": "#000000",
-    "icon_id": "84018778513098"
-  },
   "14470179": {
     "text": "Ethereum",
     "colors": [
