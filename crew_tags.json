@@ -320,6 +320,21 @@
     "side": "right",
     "font": "PermanentMarker"
   },
+  "345925913": {
+    "text": "CHAOS",
+    "colors": [
+      "#630000",
+      "#9e9b9b"
+    ],
+    "direction": "right",
+    "anim": "orbit",
+    "speed": 1,
+    "anim_height": 4,
+    "anim_speed": 4,
+    "font": "Antique",
+    "outline": "#000000",
+    "icon_id": "129590970330311"
+  },
   "351533391": {
     "text": "Coco Triad",
     "colors": [
