@@ -13,5 +13,19 @@
       "STOMP_EFFECT",
       100
     ]
+  },
+    "RANKEDSEASON1!": {
+    "Reward": [
+      {
+        "Crate": "PremiumKnife",
+        "Amount": 1
+      },
+      {
+        "Crate": "PremiumGun",
+        "Amount": 1
+      },
+      "STOMP_EFFECT",
+      100
+    ]
   }
 }
