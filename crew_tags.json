@@ -512,6 +512,19 @@
     "outline": "#ffffff",
     "icon_id": "4787980919"
   },
+  "848457578": {
+    "text": "zz2",
+    "colors": [
+      "#000000",
+      "#999999"
+    ],
+    "anim": "wave",
+    "side": "right",
+    "font": "SpecialElite",
+    "outline": "#000000",
+    "icon_id": "126204296129643",
+    "animated": false
+  },
   "878733760": {
     "text": "/Vertk",
     "colors": [
