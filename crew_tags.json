@@ -15,6 +15,21 @@
     "outline": "#000001",
     "icon_id2": "108426048068568"
   },
+  "4282565": {
+    "text": "REDEMPTION",
+    "colors": [
+      "#80141e",
+      "#80141e",
+      "#e45d74",
+      "#1d0c0d",
+      "#1d0c0d"
+    ],
+    "anim": "swing",
+    "side": "right",
+    "font": "Fondamento",
+    "outline": "#000000",
+    "icon_id2": "115120291101854"
+  },
   "5996071": {
     "text": "PARANOIA",
     "colors": [
