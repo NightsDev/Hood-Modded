@@ -557,6 +557,20 @@
     "outline": "#1a0000",
     "icon_id2": "90191240928067"
   },
+  "899752714": {
+    "text": "SYT",
+    "colors": [
+      "#2d2c2c"
+    ],
+    "direction": "up",
+    "anim": "orbit",
+    "side": "right",
+    "font": "Antique",
+    "outline": "#000000",
+    "icon_id": "118627787720856",
+    "icon_id2": "104520975430095",
+    "animated": false
+  },
   "917971059": {
     "text": "psak",
     "colors": [
