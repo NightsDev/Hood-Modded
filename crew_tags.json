@@ -286,6 +286,22 @@
     "outline": "#10001f",
     "icon_id2": "118733389341133"
   },
+  "58741926": {
+    "text": "nine²",
+    "colors": [
+      "#0023b1",
+      "#9fc1ff"
+    ],
+    "direction": "left",
+    "anim": "orbit",
+    "side": "right",
+    "speed": 1,
+    "anim_height": 4,
+    "anim_speed": 4,
+    "font": "Garamond",
+    "outline": "#00036a",
+    "icon_id2": "122734815403706"
+  },
   "59827848": {
     "text": "#14",
     "colors": [
