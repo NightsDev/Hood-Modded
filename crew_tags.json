@@ -355,6 +355,27 @@
     "outline": "#000000",
     "icon_id": "110905603581287"
   },
+  "217967051": {
+    "text": "-Oblivion-",
+    "colors": [
+      "#601f9e",
+      "#000000",
+      "#601f9e",
+      "#601f9e",
+      "#000000",
+      "#601f9e",
+      "#601f9e"
+    ],
+    "direction": "up",
+    "anim": "orbit",
+    "side": "right",
+    "speed": 0.5,
+    "anim_speed": 3.5,
+    "y_offset": 0,
+    "font": "Fantasy",
+    "icon_id2": "81826442343194",
+    "brackets": true
+  },
   "273845944": {
     "text": "/505z",
     "colors": [
