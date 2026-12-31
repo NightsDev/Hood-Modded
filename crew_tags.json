@@ -355,6 +355,22 @@
     "outline": "#000000",
     "icon_id": "110905603581287"
   },
+  "273845944": {
+    "text": "/505z",
+    "colors": [
+      "#c77dff",
+      "#50ffa0"
+    ],
+    "anim": "bounce",
+    "side": "right",
+    "speed": 0.5,
+    "anim_height": 3,
+    "anim_speed": 3,
+    "font": "Merriweather",
+    "outline": "#211a48",
+    "icon_id2": "79853171393170",
+    "brackets": true
+  },
   "292402942": {
     "text": "Goated",
     "colors": [
