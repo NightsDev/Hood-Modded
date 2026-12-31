@@ -235,6 +235,15 @@
     "icon_id": "112774819989228",
     "icon_id2": "112774819989228"
   },
+  "32520384": {
+    "text": "T1",
+    "colors": [
+      "#000056"
+    ],
+    "anim": "orbit",
+    "font": "Fantasy",
+    "animated": false
+  },
   "32905939": {
     "text": "SevenSixTwo",
     "colors": [
